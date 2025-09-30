@@ -1,0 +1,19 @@
+$primary: #0b74ff;
+$accent: #06b6d4;
+$muted: #6b7280;
+$radius: 10px;
+
+@import "~bootstrap/scss/bootstrap";
+
+body {
+  background: #f7f8fb;
+  color: #0f172a;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.navbar-brand { color: $primary !important; }
+
+.card { border-radius: $radius; }
+.btn-info { background: $accent; border-color: $accent; color: #fff; }
+
+footer { opacity: 0.8; }
